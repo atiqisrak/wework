@@ -1,0 +1,38 @@
+{
+  "tasks": [
+    {
+      "id": "f17b5f11-fb68-45d2-b10d-d7e32916ed72",
+      "title": "Bento Onboarding Presentation",
+      "category": "Product Management",
+      "tags": [
+        "Release",
+        "Stakeholder"
+      ],
+      "status": "backlog",
+      "effortHours": 2,
+      "impactScore": 3,
+      "assigneeEmployeeId": "EMP001",
+      "dueDate": "2026-05-05",
+      "sourceAttendancePlanKey": "EMP001:2026-05-04:d69f7e6b-02db-4a94-a7f4-a5a212e3fe56",
+      "createdAt": "2026-05-04T09:58:00.000Z",
+      "updatedAt": "2026-05-04T09:58:00.000Z"
+    },
+    {
+      "id": "f6a7eb78-9f53-44af-98e4-60f40d9f7fda",
+      "title": "Bento Coffee Cat brand establish",
+      "category": "Product Management",
+      "tags": [
+        "Roadmap",
+        "Specs"
+      ],
+      "status": "backlog",
+      "effortHours": 2,
+      "impactScore": 3,
+      "assigneeEmployeeId": "EMP001",
+      "dueDate": "2026-05-05",
+      "sourceAttendancePlanKey": "EMP001:2026-05-04:fd0998c4-4ef5-4f0c-a9c8-55e7de04f897",
+      "createdAt": "2026-05-04T09:58:00.000Z",
+      "updatedAt": "2026-05-04T09:58:00.000Z"
+    }
+  ]
+}

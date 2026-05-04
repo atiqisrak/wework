@@ -1,0 +1,162 @@
+{
+  "entries": [
+    {
+      "id": "EMP001:2026-05-04",
+      "employeeId": "EMP001",
+      "date": "2026-05-04",
+      "inTime": "09:00",
+      "outTime": "17:41",
+      "tasks": [
+        {
+          "id": "54128f40-0f90-45ce-b7bf-6759e1e3b08c",
+          "title": "Bento Coffee Cat Brand establishment",
+          "category": "Product Management",
+          "tags": [
+            "Roadmap",
+            "Specs",
+            "Discovery"
+          ],
+          "done": true
+        },
+        {
+          "id": "3b6dd50d-04aa-48d7-bb16-a31355e72763",
+          "title": "RnD Vistasocial",
+          "category": "Product Management",
+          "tags": [
+            "Discovery"
+          ],
+          "done": true
+        },
+        {
+          "id": "912b54dd-0712-41d1-8ad2-6ca050a5d7e8",
+          "title": "R&D Sprinklr",
+          "category": "QA",
+          "tags": [
+            "Smoke",
+            "Manual test",
+            "Test plan",
+            "UAT"
+          ],
+          "done": false
+        }
+      ],
+      "nextDayPlans": [],
+      "hrMeta": {
+        "lateMinutes": 0,
+        "isLateForHr": false,
+        "weekendOvertimeMinutes": 0,
+        "holidayOvertimeMinutes": 0,
+        "eveningOvertimeMinutes": 41
+      },
+      "updatedAt": "2026-05-04T09:52:18.131Z"
+    },
+    {
+      "id": "EMP001:2026-05-03",
+      "employeeId": "EMP001",
+      "date": "2026-05-03",
+      "inTime": "09:05",
+      "outTime": "17:45",
+      "tasks": [
+        {
+          "id": "3310155d-6860-49d4-953f-f8e76a348fb1",
+          "title": "Feature implementation, code review.",
+          "category": "Development",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.687Z"
+    },
+    {
+      "id": "HR001:2026-05-03",
+      "employeeId": "HR001",
+      "date": "2026-05-03",
+      "inTime": "08:30",
+      "outTime": "17:00",
+      "tasks": [
+        {
+          "id": "e78623b4-270f-4b16-bfc6-3fc31b7a4d83",
+          "title": "Policy review, 1:1 prep.",
+          "category": "Administration",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.688Z"
+    },
+    {
+      "id": "EMP002:2026-05-02",
+      "employeeId": "EMP002",
+      "date": "2026-05-02",
+      "inTime": "09:00",
+      "outTime": "17:30",
+      "tasks": [
+        {
+          "id": "17cf344f-ae9c-4254-8bd7-658dff6a4eb6",
+          "title": "Test case authoring, bug verification.",
+          "category": "QA",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.688Z"
+    },
+    {
+      "id": "EMP001:2026-05-01",
+      "employeeId": "EMP001",
+      "date": "2026-05-01",
+      "inTime": "08:55",
+      "outTime": "17:10",
+      "tasks": [
+        {
+          "id": "aa30fbf6-6f24-47b1-92cf-5f8453bc6f65",
+          "title": "Regression testing support.",
+          "category": "Development",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.688Z"
+    },
+    {
+      "id": "EMP002:2026-04-29",
+      "employeeId": "EMP002",
+      "date": "2026-04-29",
+      "inTime": "08:45",
+      "outTime": "17:15",
+      "tasks": [
+        {
+          "id": "30e22fdf-c792-4e3b-9984-1755ec00d90c",
+          "title": "Automation suite maintenance.",
+          "category": "QA",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.688Z"
+    },
+    {
+      "id": "EMP001:2026-04-26",
+      "employeeId": "EMP001",
+      "date": "2026-04-26",
+      "inTime": "09:15",
+      "outTime": "18:00",
+      "tasks": [
+        {
+          "id": "46af6d16-a26a-4e33-82f8-df2eba7d6e06",
+          "title": "Planning sync, backlog grooming.",
+          "category": "Development",
+          "tags": [],
+          "done": true
+        }
+      ],
+      "nextDayPlans": [],
+      "updatedAt": "2026-05-04T07:12:08.688Z"
+    }
+  ]
+}

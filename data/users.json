@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "employeeId": "HR001",
+      "pin": "1234",
+      "displayName": "Alex Morgan",
+      "roles": [
+        "hr"
+      ]
+    },
+    {
+      "employeeId": "EMP001",
+      "pin": "1234",
+      "displayName": "Jordan Lee",
+      "roles": [
+        "employee"
+      ]
+    },
+    {
+      "employeeId": "EMP002",
+      "pin": "5678",
+      "displayName": "Sam Rivera",
+      "roles": [
+        "employee"
+      ]
+    },
+    {
+      "employeeId": "EMP009",
+      "pin": "1157132",
+      "displayName": "Atiq Israk",
+      "roles": [
+        "employee"
+      ]
+    }
+  ]
+}
